@@ -6,6 +6,7 @@ import { commandMapForwards } from "./command_map.ts";
 import { commandMapBackwards } from "./command_mapb.ts";
 import { commandInspect } from "./command_inspect.ts";
 import type { CLICommand } from "./state.js";
+import { commandPokedex } from "./command_pokedex.ts";
 
 export type Commands = Record<string, CLICommand>;
 
@@ -45,6 +46,11 @@ export function getCommands(): Commands {
       name: "inspect",
       description: "Inpsect a pokemon",
       callback: commandInspect,
+    },
+    pokedex: {
+      name: "pokedex",
+      description: "Show the users pokedex",
+      callback: commandPokedex,
     },
   };
 }
